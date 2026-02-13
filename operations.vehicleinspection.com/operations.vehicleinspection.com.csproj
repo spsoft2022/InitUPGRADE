@@ -1,0 +1,90 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+	  <TargetFramework>net8.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Controllers\AppController.cs" />
+    <Compile Remove="Controllers\UserController.cs" />
+    <Compile Remove="DomainClasses\AppUserLoginRequest.cs" />
+    <Compile Remove="DomainClasses\AppUserLoginResponse.cs" />
+    <Compile Remove="DomainClasses\ChangeAppLogoRequest.cs" />
+    <Compile Remove="DomainClasses\DiverInspectionLastStatusResponse.cs" />
+    <Compile Remove="DomainClasses\GetEquipmentAssignmentRequest.cs" />
+    <Compile Remove="DomainClasses\GetInspectionFormDetailsRequest.cs" />
+    <Compile Remove="DomainClasses\GetInspectionFormDetailsResponse.cs" />
+    <Compile Remove="DomainClasses\GetInspectionListResponse.cs" />
+    <Compile Remove="DomainClasses\GetOrganizationsResponse.cs" />
+    <Compile Remove="DomainClasses\GetSymptomResponse.cs" />
+    <Compile Remove="DomainClasses\GetVehicleDefectDetailsListViews.cs" />
+    <Compile Remove="DomainClasses\GetVehicleDefectsListRequest.cs" />
+    <Compile Remove="DomainClasses\GetVehicleDetailsRequest.cs" />
+    <Compile Remove="DomainClasses\GetVehicleDetailsResponse.cs" />
+    <Compile Remove="DomainClasses\GetVehicleInspectionStatusResponse.cs" />
+    <Compile Remove="DomainClasses\GetVehiclesListRequest.cs" />
+    <Compile Remove="DomainClasses\GetVehicleViewDefectsResponse.cs" />
+    <Compile Remove="DomainClasses\SaveInspectionDetailsInput.cs" />
+    <Compile Remove="DomainClasses\UpdateDefectStatus.cs" />
+    <Compile Remove="DomainClasses\VerififyInspectionTypesRequest.cs" />
+    <Compile Remove="Implementation\AppRepository.cs" />
+    <Compile Remove="Implementation\ConnectionRepository.cs" />
+    <Compile Remove="Implementation\HelperClass.cs" />
+    <Compile Remove="Implementation\HttpResponseResult.cs" />
+    <Compile Remove="Implementation\LogNLog.cs" />
+    <Compile Remove="Implementation\TokenManager.cs" />
+    <Compile Remove="Implementation\UserRepository.cs" />
+    <Compile Remove="Implementation\Validation1.cs" />
+    <Compile Remove="Interfaces\HttpResponseDto.cs" />
+    <Compile Remove="Interfaces\IAppRepository.cs" />
+    <Compile Remove="Interfaces\ILog.cs" />
+    <Compile Remove="Interfaces\IUserRepository.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="NLog.config" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="C:\Users\spsoft\.nuget\packages\nlog.config\4.7.9\contentFiles\any\any\NLog.config" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\HelperClass.cs" Link="HelperClass.cs" />
+    <Compile Include="..\HttpResponseResult.cs" Link="HttpResponseResult.cs" />
+    <Compile Include="..\ILog.cs" Link="ILog.cs" />
+    <Compile Include="..\InspectionStatus.cs" Link="InspectionStatus.cs" />
+    <Compile Include="..\LogNLog.cs" Link="LogNLog.cs" />
+    <Compile Include="..\OperationStatus.cs" Link="OperationStatus.cs" />
+    <Compile Include="..\StringExtension.cs" Link="StringExtension.cs" />
+    <Compile Include="..\TokenManager.cs" Link="TokenManager.cs" />
+    <Compile Include="..\Validation.cs" Link="Validation.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="obj\" />
+    <Folder Include="wwwroot\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="NLog.config">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CsvHelper" Version="27.0.2" />
+    <PackageReference Include="EPPlus" Version="5.6.3" />
+    <PackageReference Include="GoogleAuthenticator" Version="2.1.1" />
+    <PackageReference Include="LumenWorks.Framework.IO" Version="3.8.0" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.1.4" />
+    <PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.15.0" />
+    <PackageReference Include="MySql.Data" Version="8.0.25" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="NLog.Config" Version="4.7.9" />
+    <PackageReference Include="QRCoder" Version="1.4.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="10.1.2" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.15.0" />
+	  <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="8.0.0" />
+  </ItemGroup>
+</Project>
